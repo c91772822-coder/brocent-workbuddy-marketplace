@@ -1,0 +1,14 @@
+{
+  "name": "brocent-sales",
+  "version": "1.0.0",
+  "description": "Brocent Sales Copilot MCP (Streamable HTTP + OAuth 2.1).",
+  "author": {
+    "name": "Brocent"
+  },
+  "mcpServers": {
+    "brocent-sales": {
+      "type": "http",
+      "url": "https://fin.centoffer.com/sales-mcp"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "brocent-workbuddy-marketplace",
+  "description": "Brocent FINOS MCP plugins for WorkBuddy / CodeBuddy (OAuth 2.1, zero secrets).",
+  "owner": {
+    "name": "Brocent"
+  },
+  "plugins": [
+    {
+      "name": "brocent-sales",
+      "source": "./plugins/brocent-sales",
+      "description": "Brocent Sales Copilot MCP (Streamable HTTP + OAuth 2.1) for deals, inbox, pricing, RFVC, quotes, mail preview and signing.",
+      "version": "1.0.0"
+    }
+  ]
+}

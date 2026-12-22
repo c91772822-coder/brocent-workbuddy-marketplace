@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "brocent-sales": {
+      "type": "http",
+      "url": "https://fin.centoffer.com/sales-mcp"
+    }
+  }
+}
